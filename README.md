@@ -57,12 +57,12 @@ Core: DSA · Git · GitHub
 ## Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
+- Nov 28, 2026: pushed 1 commit to [orion-pax09/Numpy_Pandas_Matplotlib_daily_Practice](https://github.com/orion-pax09/Numpy_Pandas_Matplotlib_daily_Practice).
+- Nov 27, 2026: pushed 1 commit to [orion-pax09/Numpy_Pandas_Matplotlib_daily_Practice](https://github.com/orion-pax09/Numpy_Pandas_Matplotlib_daily_Practice).
 - Nov 21, 2026: pushed 1 commit to [orion-pax09/Numpy_Pandas_Matplotlib_daily_Practice](https://github.com/orion-pax09/Numpy_Pandas_Matplotlib_daily_Practice).
 - Nov 18, 2026: pushed 1 commit to [orion-pax09/Numpy_Pandas_Matplotlib_daily_Practice](https://github.com/orion-pax09/Numpy_Pandas_Matplotlib_daily_Practice).
 - Nov 17, 2026: pushed 1 commit to [orion-pax09/Learn_DSA](https://github.com/orion-pax09/Learn_DSA).
 - Nov 15, 2026: pushed 1 commit to [orion-pax09/Numpy_Pandas_Matplotlib_daily_Practice](https://github.com/orion-pax09/Numpy_Pandas_Matplotlib_daily_Practice).
-- Nov 13, 2026: pushed 1 commit to [orion-pax09/Spendsense](https://github.com/orion-pax09/Spendsense).
-- Nov 13, 2026: pushed 1 commit to [orion-pax09/LeetCode-75----DSA-Mastery-Journal](https://github.com/orion-pax09/LeetCode-75----DSA-Mastery-Journal).
 <!-- AUTO:ACTIVITY:END -->
 
 ---
